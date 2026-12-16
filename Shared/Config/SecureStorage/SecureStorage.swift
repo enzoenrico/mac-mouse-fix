@@ -192,7 +192,7 @@ func _secureStorageRunLoop() -> CFRunLoop {
     
     /// Core lvl 0
     
-    private static let label = "com.nuebling.mac-mouse-fix.secure-storage" /// "MFSecureStorage"
+    private static let label = "com.kyou.mac-mouse-fix.secure-storage" /// "MFSecureStorage"
     
     private static func baseQuery() -> [String: Any] {
         
